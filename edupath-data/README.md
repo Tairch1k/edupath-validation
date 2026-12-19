@@ -17,3 +17,6 @@ Supplementary material for the paper "EduPath ..." (IEEE DG 2027).
 ## Sources
 Official order No. 443 and No. 210; press release of the Ministry of Science and Higher Education (7 Aug 2026); testcenter.kz minimum scores 2026.
 Check the terms of the original sources before redistributing the 2025 aggregator values.
+
+## Note on Table I of the paper (catalogue size)
+data/ntc2026_agg.csv holds all rows of the official list. Table I of the paper counts only the catalogue rows: general quota, full-time, funder mnvo (1266 rows, 43 420 grants, 88 university codes), minus (a) 9 rows (649 grants) of two programme groups, B083 and B161, that are not among the 131 GOPs of the catalogue, and (b) 1 row without a university code (B058, passing score 50, 969 grants). The result is 1256 rows, 87 universities and 41 802 grants, as in Table I. The filter does not affect the validation results (they use only the 1118 matched rows of data/transitions_2025_2026.csv).
